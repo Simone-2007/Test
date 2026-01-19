@@ -1,1 +1,7 @@
 # Test
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Test OK</h1>
+</body>
+</html>
